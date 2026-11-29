@@ -793,10 +793,10 @@
   },
   "liberusoftware/webhooks": {
     "path": "modules/webhooks",
-    "reference": "840c0cdc9064abe3a2a61700d12901a60e585ae3",
+    "reference": "2a2668992a2eb41f4b5f0efdc65078e4c768bea1",
     "repository": "https://github.com/liberusoftware/module-webhooks",
-    "source_signature": "a745e5565822b3b055cac838750c61ce0883a5983fcbe531358a3a5a6e59946d",
-    "source_tree": "ea3d2986ba904f6b090f0bab790de3cf91886a68",
-    "version": "1.5.1"
+    "source_signature": "50b88f92b3a65f14b4d6ba93b37249e297627e9160c528a031d8c1f404065cec",
+    "source_tree": "bb57aab4fb7f8786aa85da20f895235537195aa4",
+    "version": "1.6.0"
   }
 }
