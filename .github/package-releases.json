@@ -777,11 +777,11 @@
   },
   "liberusoftware/two-factor-authentication": {
     "path": "modules/two-factor-authentication",
-    "reference": "3ca80cbc17980d9749faf765c0db847ba43c4d29",
+    "reference": "b97a779848472c03cb20f3e9ac825ffc1173f798",
     "repository": "https://github.com/liberusoftware/module-two-factor-authentication",
-    "source_signature": "bdc7d5e730187b97a8d079b0a4dcf690e113a9c7d76149e48aeabe9066abf199",
-    "source_tree": "21c52926225fb1ae0bfffe3ef3dd15535a9fecb2",
-    "version": "1.4.6"
+    "source_signature": "c889b4e4652a87355ae80d4075d71a00efbe2e94e3ed4a556752cd7b19f3894c",
+    "source_tree": "b98b74a714b5aac312047e16c73b8efbf4d743b9",
+    "version": "1.5.0"
   },
   "liberusoftware/users-roles": {
     "path": "modules/users-roles",
