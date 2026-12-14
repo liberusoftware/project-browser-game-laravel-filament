@@ -40,7 +40,7 @@ it('renders the tenant-scoped Shield RoleResource without a 500', function () {
 
     setPermissionsTeamId($team->id);
     $owner->assignRole(Role::findOrCreate('super_admin', 'web'));
-    $editor = Role::create(['name' => 'editor', 'guard_name' => 'web']);
+    $editor = Role::findOrCreate('editor', 'web');
 
     // Default shield config gates access via permissions, not a gate bypass; authorise
     // for this render so the tenant-scoped table query actually executes.
