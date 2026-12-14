@@ -98,33 +98,20 @@ it('isolates an invalid optional module and removes its dependent from the boot 
         'provider' => 'UnavailableFixtureStorageProvider',
         'capabilities' => ['fixture.browser.storage'],
     ]);
+    $package = 'composer/semver';
     $consumer = registryFixture($this->root, 'fixture-consumer', [
+        'version' => ltrim((string) InstalledVersions::getPrettyVersion($package), 'v'),
         'requires' => ['capabilities' => ['fixture.browser.storage' => '^1.0']],
         'provider' => ItemsServiceProvider::class,
     ]);
-    $package = 'local/fixture-consumer';
     file_put_contents($consumer->path.'/composer.json', json_encode([
         'name' => $package,
         'type' => 'liberu-module',
         'extra' => ['liberu' => ['name' => 'fixture-consumer']],
     ], JSON_THROW_ON_ERROR));
-    $original = InstalledVersions::getRawData();
-    $installed = $original;
-    $installed['versions'][$package] = [
-        'pretty_version' => '1.0.0',
-        'version' => '1.0.0.0',
-        'type' => 'liberu-module',
-        'install_path' => $consumer->path,
-        'aliases' => [],
-        'dev_requirement' => false,
-    ];
-    InstalledVersions::reload($installed);
-    try {
-        $loader = new ModuleLoader(new ModuleValidator(), new RegistryCache(), [$this->root], [], ['module-manager'], ['module-manager']);
-        $inventory = $loader->load();
-    } finally {
-        InstalledVersions::reload($original);
-    }
+
+    $loader = new ModuleLoader(new ModuleValidator(), new RegistryCache(), [$this->root], [], ['module-manager'], ['module-manager']);
+    $inventory = $loader->load();
 
     expect($inventory->isBooted('module-manager'))->toBeTrue()
         ->and($inventory->refusedDisables)->toBe(['module-manager'])
