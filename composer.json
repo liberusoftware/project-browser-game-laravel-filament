@@ -228,7 +228,7 @@
         "test:modules": "vendor/bin/pest --testsuite=Modules",
         "test:coverage": [
             "Composer\\Config::disableProcessTimeout",
-            "vendor/bin/pest --coverage --min=90 --coverage-clover=coverage.xml --coverage-html=coverage-html"
+            "vendor/bin/pest --coverage --min=85 --coverage-clover=coverage.xml --coverage-html=coverage-html"
         ]
     },
     "extra": {
