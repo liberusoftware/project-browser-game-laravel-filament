@@ -271,6 +271,14 @@
     "source_tree": "c6428ce4b78c4c099d4bc7c6873575c904bec6c1",
     "version": "1.0.1"
   },
+  "liberusoftware/module-browser-game-combat-filament": {
+    "path": "modules/browser-game-combat-filament",
+    "reference": "c7b80ea4261e5cabc65502778435f142976529ea",
+    "repository": "https://github.com/liberusoftware/module-browser-game-combat-filament",
+    "source_signature": "f85aed487a7167fd02e88d72fdc52103c3b8f7799b157b7341c7ae140cd3e978",
+    "source_tree": "787e7daf3e0f78d5fe67d20ca20f85f35264ac59",
+    "version": "1.0.2"
+  },
   "liberusoftware/module-browser-game-combat-livewire": {
     "path": "modules/browser-game-combat-livewire",
     "reference": "776455fd66c192f93d0637bdf2664d1314d739c4",
@@ -551,6 +559,14 @@
     "source_tree": "db2baf9dcfcac00da987c107b37ffc962d2a794e",
     "version": "1.0.1"
   },
+  "liberusoftware/module-browser-game-quests-filament": {
+    "path": "modules/browser-game-quests-filament",
+    "reference": "e775a7a97b4ca79760214eaebeb2a3c0c43f50f2",
+    "repository": "https://github.com/liberusoftware/module-browser-game-quests-filament",
+    "source_signature": "d3db670ab8e19460411a3f113f7a1bd348ebe97f2729dde16a06f6a0d98dc99d",
+    "source_tree": "94e16f780a694c68b7e30c25c25198cb5eec0d4a",
+    "version": "1.0.2"
+  },
   "liberusoftware/module-browser-game-quests-livewire": {
     "path": "modules/browser-game-quests-livewire",
     "reference": "f296a2636e66e660d0fefc7cf6df97bfa70b6d96",
@@ -638,6 +654,14 @@
     "source_signature": "cb257cdad59c83e9c5a8e94ef1d5d9bf48e78278770ec48bb525df02c79b9e37",
     "source_tree": "41a2b52207e3fb25cc0884fe41016c29352a84ef",
     "version": "1.5.1"
+  },
+  "liberusoftware/organizations-teams": {
+    "path": "modules/organizations-teams",
+    "reference": "d776fa63a80417a426622c4293ede39f2cf2ad65",
+    "repository": "https://github.com/liberusoftware/module-organizations-teams",
+    "source_signature": "c5d79e40fdcd05598582f1236ccd63cd23f03ae0634f3aaefd0acaa3db161c5c",
+    "source_tree": "82f59e4b07c28e4119b833df9186797e25afd837",
+    "version": "1.16.0"
   },
   "liberusoftware/organizations-teams-filament": {
     "path": "modules/organizations-teams-filament",
@@ -766,6 +790,14 @@
     "source_signature": "5a6d5fca80ff251a2bd79cd7c36e9f442b0dd92453745f082d93680797c415db",
     "source_tree": "d9def70b350f2da2551e9085b79c4e27b8af9a49",
     "version": "1.11.0"
+  },
+  "liberusoftware/theme-support": {
+    "path": "modules/theme-support",
+    "reference": "4d95781460f284858998bbe299480ccdef76df7b",
+    "repository": "https://github.com/liberusoftware/module-theme-support",
+    "source_signature": "2b1e8306c7e38dcaaec3bb606c51ad70021b2f18a2d42f4aae5dba5fb64374e7",
+    "source_tree": "56062eeb24214cd6e89754365e7e9ab8881cf0d6",
+    "version": "1.10.0"
   },
   "liberusoftware/theme-support-livewire": {
     "path": "modules/theme-support-livewire",
