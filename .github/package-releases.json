@@ -657,11 +657,11 @@
   },
   "liberusoftware/organizations-teams": {
     "path": "modules/organizations-teams",
-    "reference": "d776fa63a80417a426622c4293ede39f2cf2ad65",
+    "reference": "210da4ef638f3b2c9bd3fe11748906afa4cc686a",
     "repository": "https://github.com/liberusoftware/module-organizations-teams",
-    "source_signature": "c5d79e40fdcd05598582f1236ccd63cd23f03ae0634f3aaefd0acaa3db161c5c",
-    "source_tree": "82f59e4b07c28e4119b833df9186797e25afd837",
-    "version": "1.16.0"
+    "source_signature": "d89b0ddd14a245e4868a78b3afe34c75dbbaa1ad256308030ac5d4c08133dc34",
+    "source_tree": "67088d8036f6b3fbd9baa661d83ea537edc27913",
+    "version": "1.16.1"
   },
   "liberusoftware/organizations-teams-filament": {
     "path": "modules/organizations-teams-filament",
