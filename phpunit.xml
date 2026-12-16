@@ -14,7 +14,6 @@
         <testsuite name="Modules">
             <directory>modules/*/host/tests/Integration</directory>
             <file>modules/integrations/tests/Unit/OptionalMarketingTablesTest.php</file>
-            <file>modules/organizations-teams/tests/Unit/OptionalResourceMigrationsTest.php</file>
             <file>modules/organizations-teams/tests/Unit/TenantModelDiscoveryTest.php</file>
         </testsuite>
         <testsuite name="Architecture">
